@@ -1,0 +1,23 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #eef4fb; color: #1d2b3a; }
+main { max-width: 640px; margin: 0 auto; padding: 24px 16px; }
+h1 { margin: 0 0 4px; }
+h2 { margin: 0; font-size: 1.15rem; }
+.sub, footer { color: #5b6b7c; font-size: .9rem; }
+#search-form { display: flex; gap: 8px; }
+#city-input { flex: 1; min-width: 0; padding: 12px; border: 1px solid #b9c8d8; border-radius: 8px; font-size: 1rem; }
+button { padding: 10px 16px; border: 0; border-radius: 8px; background: #1565c0; color: #fff; cursor: pointer; }
+button:disabled { opacity: .5; cursor: default; }
+#status { min-height: 1.4em; }
+#status.loading { color: #1565c0; }
+#status.success { color: #2e7d32; }
+#status.error, #status.empty { color: #c62828; }
+.card { background: #fff; border-radius: 12px; padding: 20px; margin-bottom: 16px; box-shadow: 0 2px 8px #0001; }
+.head { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+#result { display: none; }
+#temp { font-size: 3rem; font-weight: 700; margin: 8px 0 0; }
+#advice { background: #fff6d9; padding: 12px; border-radius: 8px; }
+#fav-list { list-style: none; padding: 0; margin: 12px 0 0; }
+#fav-list li { display: flex; justify-content: space-between; padding: 6px 0; gap: 8px; }
+.fav-load { flex: 1; text-align: left; background: #e3eefb; color: #1d2b3a; }
+.fav-del { background: #8a98a8; }

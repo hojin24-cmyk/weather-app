@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>외출 날씨 도우미</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>외출 날씨 도우미</h1>
+    <p class="sub">도시를 검색하면 지금 날씨와 24시간 예보, 옷차림을 알려줍니다.</p>
+
+    <form id="search-form">
+      <input id="city-input" type="text" placeholder="예: 서울, 부산, Tokyo" autocomplete="off">
+      <button type="submit">검색</button>
+    </form>
+
+    <p id="status" role="status"></p>
+
+    <section id="result" class="card">
+      <div class="head">
+        <h2 id="city-name"></h2>
+        <button id="fav-add" type="button">☆ 즐겨찾기</button>
+      </div>
+      <p id="temp"></p>
+      <p id="detail"></p>
+      <p id="advice"></p>
+      <canvas id="chart"></canvas>
+    </section>
+
+    <section class="card">
+      <h2>즐겨찾는 도시</h2>
+      <ul id="fav-list"></ul>
+      <p id="fav-empty">아직 저장한 도시가 없습니다.</p>
+    </section>
+
+    <footer>날씨 데이터: <a href="https://open-meteo.com/">Open-Meteo</a></footer>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
